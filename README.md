@@ -29,11 +29,11 @@ The mode is detected automatically from the inputs you provide — see [Notes](#
     # The Capawesome Cloud app ID.
     # Required.
     appId: ''
-    # The exact Android version code (`versionCode`) of the native binary that already includes this bundle. Devices on that version do not download it while they run their built-in bundle.
+    # The exact Android version of the native binary that already includes this bundle. A version name (`versionName`) such as `1.2.3`, or a version code (`versionCode`) if the app still uses version codes. Devices on that version do not download it while they run their built-in bundle.
     androidEq: ''
-    # The maximum Android version code (`versionCode`) that the bundle supports.
+    # The maximum Android version that the bundle supports. A version name (`versionName`) such as `1.2.3`, or a version code (`versionCode`) if the app still uses version codes.
     androidMax: ''
-    # The minimum Android version code (`versionCode`) that the bundle supports.
+    # The minimum Android version that the bundle supports. A version name (`versionName`) such as `1.2.3`, or a version code (`versionCode`) if the app still uses version codes.
     androidMin: ''
     # The artifact type to deploy. Must be either `zip` or `manifest`. Defaults to `zip`. Used with cloud uploads only.
     artifactType: ''
@@ -47,11 +47,11 @@ The mode is detected automatically from the inputs you provide — see [Notes](#
     environment: ''
     # The Git reference (branch, tag, or commit SHA) to associate with the bundle. For cloud builds, the reference that is built.
     gitRef: ''
-    # The exact iOS bundle version (`CFBundleVersion`) of the native binary that already includes this bundle. Devices on that version do not download it while they run their built-in bundle.
+    # The exact iOS version of the native binary that already includes this bundle. A version name (`CFBundleShortVersionString`) such as `1.2.3`, or a version code (`CFBundleVersion`) if the app still uses version codes. Devices on that version do not download it while they run their built-in bundle.
     iosEq: ''
-    # The maximum iOS bundle version (`CFBundleVersion`) that the bundle supports.
+    # The maximum iOS version that the bundle supports. A version name (`CFBundleShortVersionString`) such as `1.2.3`, or a version code (`CFBundleVersion`) if the app still uses version codes.
     iosMax: ''
-    # The minimum iOS bundle version (`CFBundleVersion`) that the bundle supports.
+    # The minimum iOS version that the bundle supports. A version name (`CFBundleShortVersionString`) such as `1.2.3`, or a version code (`CFBundleVersion`) if the app still uses version codes.
     iosMin: ''
     # For cloud uploads, the path to the bundle to upload (a folder or zip archive).
     # For cloud builds, the path to the local source files.
