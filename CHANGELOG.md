@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [release-please](https://github.com/googleapis/release-please) for commit guidelines.
 
+## [0.1.4](https://github.com/capawesome-team/cloud-live-update-action/compare/v0.1.3...v0.1.4) (2026-12-12)
+
+
+### Features
+
+* accept version names for the native version range of a bundle ([#15](https://github.com/capawesome-team/cloud-live-update-action/issues/15)) ([9d15a4d](https://github.com/capawesome-team/cloud-live-update-action/commit/9d15a4d35ef173aa1aa8ccee602a0d1f3fea6baf))
+
 ## [0.1.3](https://github.com/capawesome-team/cloud-live-update-action/compare/v0.1.2...v0.1.3) (2026-11-02)
 
 
